@@ -1,0 +1,25 @@
+.calculator{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 10px;
+  max-width: 300px;
+  margin: 20px auto;
+}
+
+
+input{
+  width:250px;
+  height:40px;
+  margin-bottom: 10px;
+  font-size: 18px;
+  /* text-align: right; */
+}
+
+button{
+  height: 60px;
+  border-radius: 10px;
+  border: 2px solid #333;
+  font-size: 20px;
+  background: #eee;
+  cursor: pointer;
+}
