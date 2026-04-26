@@ -44,6 +44,10 @@ const calculate = (expression) => {
       setResult(null);
     } else if (button === "=") {
       try {
+        if(input.length===0){
+          setResult("Error");
+          return;
+        }
         const result=calculate(input);
         setResult(result);
       } catch {
